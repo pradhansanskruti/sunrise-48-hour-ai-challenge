@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this project using the following information."
+title: "sunrise-48-hour-ai-challenge"
+authors:
+  - family-names: Pradhan
+    given-names: Sanskruti
+type: software
+date-released: 2026-12-11
